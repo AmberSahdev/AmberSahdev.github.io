@@ -1,0 +1,28 @@
+# Amber Sahdev
+
+
+## Projects
+
+- [GPT](https://github.com/AmberSahdev/GPT-from-scratch) - Building and Training GPT from Scratch
+- [Open Interface](https://github.com/AmberSahdev/Open-Interface) - Early Computer-Use Agent
+- [US Patent US12339867B1](https://patents.google.com/patent/US12339867B1/en) - Deletions in Planet-Scale Distributed Systems
+- [Wheredle](https://wheredle.xyz) - 500k+ users, played 6M+ times, [PC Gamer Article](https://www.pcgamer.com/combine-wordle-with-geoguessr-and-youve-got-a-new-daily-fixation-wheredle/)
+- [Braille](https://ambersah.dev/wrist-braille-display/) - Wearable Braille Display
+- [Edge](https://CxEdge.ai) - PostHog for Voice AI
+- [Redial](https://RedialAPI.com) - AI Telephony Infrastructure
+- [Early Bird GetsTheWorm](https://getstheworm.com)
+- [Nudge](https://NudgeNotifier.com) - Used by Salesforce, Google, Microsoft, Berkeley, and more.
+
+## Education
+- University of Illinois at Urbana-Champaign. 
+- Bachelors + Masters in Computer Engineering.
+- Focused on machine learning and AI. 
+
+## Links
+
+- [Website](https://ambersah.dev/)
+- [Resume](https://ambersah.dev/resume)
+- [Twitter](https://www.x.com/AmberSahdev)
+- [GitHub](https://github.com/AmberSahdev)
+- [LinkedIn](https://www.linkedin.com/in/AmberSahdev)
+- [Substack](https://substack.com/@ambersahdev)
